@@ -12,7 +12,7 @@ Example of what you can get (this one is purple, yours will be your own):
  ╚████╔╝ ██║██║     ███████╗██║  ██║
   ╚═══╝  ╚═╝╚═╝     ╚══════╝╚═╝  ╚═╝
 
-  [ you@your-pc ]  //  quiet. fast. deadly.
+  [ you@your-pc ]  //  quiet. fast. curious.
   Sunday, 20 December 2026
 ```
 
